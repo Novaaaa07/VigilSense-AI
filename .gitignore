@@ -1,0 +1,15 @@
+# 1. Python Virtual Environment & Cache
+backend/.venv/
+__pycache__/
+*.pyc
+
+# 2. Secret Environment Keys
+.env
+backend/.env
+
+# 3. Heavy Runtime Videos, Clips & Vector DB Data
+backend/data/
+backend/qdrant_data/
+*.mp4
+*.avi
+*.pdf
